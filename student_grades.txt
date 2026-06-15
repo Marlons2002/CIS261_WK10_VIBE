@@ -1,0 +1,3 @@
+Alice Johnson|S1001|95.0|88.0|92.0
+Bob Smith|S1002|78.0|82.0|75.0
+Jamie Smith|S1003|65.0|98.0|75.0
